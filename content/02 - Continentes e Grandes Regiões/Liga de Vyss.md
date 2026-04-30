@@ -2,6 +2,8 @@
 type: organization
 public: true
 region: Colar de Vyss
+aliases:
+  - liga-de-vyss
 ---
 
 # Liga de Vyss

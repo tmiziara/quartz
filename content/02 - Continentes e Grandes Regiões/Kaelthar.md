@@ -1,6 +1,8 @@
 ---
 type: continent
 public: true
+aliases:
+  - kaelthar
 ---
 
 # Kaelthar

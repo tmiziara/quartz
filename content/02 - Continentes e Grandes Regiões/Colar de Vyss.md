@@ -1,6 +1,8 @@
 ---
 type: archipelago
 public: true
+aliases:
+  - colar-de-vyss
 ---
 
 # Colar de Vyss

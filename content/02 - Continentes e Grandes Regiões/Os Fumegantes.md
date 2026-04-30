@@ -1,6 +1,8 @@
 ---
 type: region
 public: true
+aliases:
+  - os-fumegantes
 ---
 
 # Os Fumegantes

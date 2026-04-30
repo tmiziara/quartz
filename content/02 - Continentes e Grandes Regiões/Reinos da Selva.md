@@ -2,6 +2,8 @@
 type: nation_group
 public: true
 continent: Drath Morin
+aliases:
+  - reinos-da-selva
 ---
 
 # Reinos da Selva

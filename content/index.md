@@ -1,4 +1,5 @@
 ---
+title: Guia do Jogador
 type: index
 section: guia_do_jogador
 public: true

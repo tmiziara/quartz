@@ -4,6 +4,7 @@ scope: publico
 public: true
 aliases:
   - Valdren
+  - valdren
 tags:
   - continente
   - valdren
